@@ -1,0 +1,18 @@
+Python 3.13.5 Linux
+test_all_or_no_report (test_studies.Experiments.test_all_or_no_report) ... ok
+test_extra_profiles (test_studies.Experiments.test_extra_profiles) ... ok
+test_matched_first (test_studies.Experiments.test_matched_first) ... ok
+test_missing_offset (test_studies.Experiments.test_missing_offset) ... ok
+test_no_future_access (test_studies.Experiments.test_no_future_access) ... ok
+test_noiseless (test_studies.Experiments.test_noiseless) ... ok
+test_reproducibility (test_studies.Experiments.test_reproducibility) ... ok
+test_triplets (test_studies.Experiments.test_triplets) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.116s
+
+OK
+Local report: /workspace/tyndall/Tyndall_Agent_Workspace/runs/tmpv7jghl6k/first/report.html
+Local report: /workspace/tyndall/Tyndall_Agent_Workspace/runs/tmpv7jghl6k/second/report.html
+Plan and dependencies OK. 20 tasks, 58.0 hours, distinct seed blocks.
+PASS. Pilot checksums, tests, numeric checkpoints and two local replays verified.

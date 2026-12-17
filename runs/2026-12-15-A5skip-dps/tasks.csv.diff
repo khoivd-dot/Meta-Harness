@@ -1,0 +1,8 @@
+5c5
+< A1,core,4,S3,Build evidence-limited simulator,Hidden observation tests pass and matched case identities stay private,pending,
+---
+> A1,core,4,S3,Build evidence-limited simulator,Hidden observation tests pass and matched case identities stay private,active,
+9c9
+< A5,conditional,5,S3,Replay recorded curves if available,Data map verified and measured changes kept distinct from injected faults,pending,
+---
+> A5,conditional,5,S3,Replay recorded curves if available,Data map verified and measured changes kept distinct from injected faults,skipped,runs/2026-12-15-S3-lead/ADDENDUM_1.md

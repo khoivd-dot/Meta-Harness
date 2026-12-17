@@ -1,0 +1,18 @@
+2026-12-15T02:26:11+00:00
+# PATH binaries
+ollama: absent
+llama-cli: absent
+llama-server: absent
+llamafile: absent
+lms: absent
+vllm: absent
+mlc_llm: absent
+koboldcpp: absent
+# model files (*.gguf *.ggml *.safetensors *.bin >100MB) under / excluding /proc /sys
+# dirs
+ls: cannot access '/home/box/.ollama': No such file or directory
+ls: cannot access '/home/box/.cache/huggingface': No such file or directory
+ls: cannot access '/home/box/.cache/lm-studio': No such file or directory
+# python modules
+python3 {'llama_cpp': False, 'transformers': False, 'torch': False, 'vllm': False, 'ctransformers': False, 'gpt4all': False}
+/home/box/.local/share/uv/python/cpython-3.11-linux-x86_64-gnu/bin/python3.11 {'llama_cpp': False, 'transformers': False, 'torch': False, 'vllm': False, 'ctransformers': False, 'gpt4all': False}
